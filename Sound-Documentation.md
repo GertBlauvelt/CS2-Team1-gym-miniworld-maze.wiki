@@ -1,1 +1,1 @@
-Welcome to the CS2-Team1-gym-miniworld-maze wiki!
+Here is an explanation for the sound of our maze
