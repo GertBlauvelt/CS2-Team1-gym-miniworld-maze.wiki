@@ -1,1 +1,1 @@
-Here is an explanation of the game *itself*
+We did not add much in the way of a game. The maze consists of 3 very simple lines of duckies to zig zag between. The objects are placed randomly throughout the world for the player to find.
