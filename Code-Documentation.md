@@ -1,3 +1,5 @@
+***This was written in a google doc originally, so that formatting is slightly very wonky in places, and there are missing images.***
+
 Code (Rowan & Gerrit):
 Overall Structure of Code:
 The code starts by importing numpy and math from the outerworld. A few other things are imported from game’s files, including information on rooms and environments, the image frame, meshes, box, key, & ball commands, and color names.
